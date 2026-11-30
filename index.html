@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paint Area Calculator 🎨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 147</span>
+            <h1>🎨 PAINT AREA CALCULATOR</h1>
+            <p>Hitung luas dinding ruangan dan estimasi kaleng cat yang kubutuhkan!</p>
+        </header>
+
+        <!-- Calculator Form -->
+        <div class="calculator-form">
+            <div class="input-grid">
+                <div class="input-group">
+                    <label for="input-length">Keliling / Panjang (m):</label>
+                    <input type="number" id="input-length" placeholder="Contoh: 12" min="1" step="0.1" value="12">
+                </div>
+                <div class="input-group">
+                    <label for="input-height">Tinggi Dinding (m):</label>
+                    <input type="number" id="input-height" placeholder="Contoh: 3" min="1" step="0.1" value="3">
+                </div>
+            </div>
+
+            <div class="input-grid">
+                <div class="input-group">
+                    <label for="input-doors">Jumlah Pintu / Jendela:</label>
+                    <input type="number" id="input-doors" placeholder="Contoh: 2" min="0" value="2">
+                </div>
+                <div class="input-group">
+                    <label for="input-coats">Jumlah Lapisan Cat:</label>
+                    <input type="number" id="input-coats" placeholder="Contoh: 2" min="1" value="2">
+                </div>
+            </div>
+
+            <button type="button" id="btn-calculate" class="btn-calculate">✨ HITUNG KEBUTUHAN CAT</button>
+        </div>
+
+        <!-- Result Box -->
+        <div class="result-grid">
+            <div class="result-box area">
+                <span class="result-label">Luas Dinding Bersih</span>
+                <strong id="val-area">32.0 m²</strong>
+            </div>
+            <div class="result-box cans">
+                <span class="result-label">Estimasi Kaleng Cat</span>
+                <strong id="val-cans">3 Kaleng 🪣</strong>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
